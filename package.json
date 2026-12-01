@@ -1,0 +1,9 @@
+{
+  "name": "tron-energy-fee-calculator",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency CLI calculator comparing TRX burning vs TRON Energy rental for USDT-TRC20 transfers.",
+  "main": "index.mjs",
+  "homepage": "https://gas.spaceiax.com/",
+  "license": "MIT"
+}
